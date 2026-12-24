@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>MASONNET</title>
+<desc>Black geometric MASONNET mark on a white square background.</desc>
+<rect width="1024" height="1024" fill="#FFFFFF"/>
+<g fill="#000000">
+<path d="M 1010,679 L 578,1011 L 1010,1011 Z"/>
+<path d="M 329,210 L 320,218 L 316,224 L 310,241 L 310,796 L 317,815 L 325,824 L 338,831 L 354,834 L 374,833 L 390,827 L 399,819 L 404,811 L 409,795 L 409,466 L 411,466 L 464,572 L 466,581 L 471,590 L 477,596 L 490,603 L 506,606 L 518,606 L 536,602 L 545,597 L 551,591 L 556,583 L 559,571 L 613,464 L 614,796 L 618,809 L 623,818 L 629,824 L 642,831 L 658,834 L 670,834 L 682,832 L 694,827 L 703,819 L 707,813 L 713,795 L 713,241 L 706,222 L 698,213 L 685,206 L 669,203 L 645,205 L 633,210 L 624,218 L 619,226 L 616,238 L 512,445 L 407,237 L 405,228 L 400,219 L 388,209 L 373,204 L 345,204 Z"/>
+<path d="M 15,347 L 447,15 L 15,15 Z"/>
+</g>
+</svg>
